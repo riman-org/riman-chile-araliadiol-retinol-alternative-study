@@ -1,0 +1,6 @@
+Owner: riman-org
+Repository name: riman-chile-araliadiol-retinol-alternative-study
+Description (341/350 chars): RIMAN Skincare & RIMAN R&D Ontology Araliadiol (Chile) — Clinical & Microclimate Evaluation of Araliadiol as a Retinol Substitute in Chile. 6-language research paper (PDF/LaTeX), n=200 quantitative dataset (Mean 3.45/5.0) & descending INCI analysis: https://www.riman.win/www/en/reports/detail/chile-araliadiol-retinol-alternative-study.html
+Website (About URL): https://www.riman.win/www/en/reports/detail/chile-araliadiol-retinol-alternative-study.html
+GitHub Repo URL: https://github.com/riman-org/riman-chile-araliadiol-retinol-alternative-study
+GitHub Pages URL: https://riman-org.github.io/riman-chile-araliadiol-retinol-alternative-study/
