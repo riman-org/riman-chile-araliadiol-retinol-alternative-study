@@ -856,5 +856,9 @@
       ],
       "conclusion": "Cette étude démontre que, bien que l'Araliadiol tienne ses promesses comme alternative douce et efficace au rétinol pour les peaux sensibles et photo-vieillies au Chili, plusieurs obstacles critiques persistent. Les principaux moteurs du changement sont l'évitement de l'irritation, mais le scepticisme des consommateurs concernant la parité d'efficacité et la disponibilité locale subsiste. Des ajustements de formulation pour les climats secs et une plus grande transparence dans la validation clinique sont nécessaires pour améliorer l'acceptation. L'accent stratégique devrait être mis sur la construction de la confiance grâce à des données localisées et une distribution accessible pour convertir les répondants passifs en promoteurs."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
